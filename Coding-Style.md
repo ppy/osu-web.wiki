@@ -15,4 +15,9 @@ The list is incomplete and may be wrong.
 - php class: `PascalCase`
 - php function inside class: `camelCase`
 - php helper function: `snake_case`
-- php variables: `camelCase`
+- php variable: `camelCase`
+- laravel model relation: `camelCase`
+- json:
+  - key: `snake_case`
+  - include: `snake_case`
+  - include function: `PascalCase` (so it's `includePascalCase`)
