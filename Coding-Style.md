@@ -9,14 +9,16 @@ The list is incomplete and may be wrong.
 - translation file (filename, key): `snake_case`
 - blade filename: `snake_case`
 - less css: `kebab-case`
-- javascript class: `PascalCase`
-- javascript function: `camelCase`
-- javascript filename: `kebab-case`
-- php class: `PascalCase`
-- php function inside class: `camelCase`
-- php helper function: `snake_case`
-- php variable: `camelCase`
-- laravel model relation: `camelCase`
+- javascript:
+  - class: `PascalCase`
+  - function: `camelCase`
+  - filename: `kebab-case`
+- php:
+  - class: `PascalCase`
+  - function inside class: `camelCase`
+  - helper function: `snake_case`
+  - variable: `camelCase`
+  - laravel model relation: `camelCase`
 - json:
   - key: `snake_case`
   - include: `snake_case`
