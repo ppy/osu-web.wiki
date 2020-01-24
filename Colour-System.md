@@ -18,8 +18,8 @@ https://www.figma.com/file/VIkXMYNPMtQem2RJg9k2iQ/Asset%2FColours
 Because the colour system utilises CSS variables to calculate the colours dynamically, certain LESS functions won't work as expected as they expect actual colours and don't handle CSS vars.
 
 ## `fade()`
-The current workaround for `fade(@color, @amount)` is to use `.osu-hsla(@colour, @alpha)[@hsla]` instead.
+The current workaround for `fade(@color, @amount)` is to use `osu-hsla(@colour, @alpha)` instead.
 
-e.g. `color: .osu-hsla(@osu-colour-b6, 0.5)[@hsla];`
+e.g. `color: osu-hsla(@osu-colour-b6, 0.5);`
 
-Note that while `fade()` expects opacity to be 0-100%,  `.osu-hsla()` expects the opacity to be 0-1.
+Note that while `fade()` expects opacity to be 0-100%,  `osu-hsla()` expects the opacity to be 0-1.
