@@ -1,6 +1,6 @@
 PHP
 ===
-- whatever styleci says
+- whatever phpcs says
 
 Naming Case
 ===========
