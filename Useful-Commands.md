@@ -31,3 +31,5 @@ Available `--types`:
 - `users`
 
 Multiple types can be specified separated by comma.
+
+Add `--cleanup` parameter to remove the previous index when creating a new index instead of inplace.
