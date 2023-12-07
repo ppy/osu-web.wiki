@@ -24,9 +24,10 @@ php artisan es:index-documents --inplace
 
 Remove `--inplace` parameter to create new index instead.
 
-Available `--types` option:
+Available `--types`:
 - `artist_tracks`
 - `beatmapsets`
 - `posts`
 - `users`
+
 Multiple types can be specified separated by comma.
