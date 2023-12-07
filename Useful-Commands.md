@@ -16,7 +16,7 @@ tinker> app('groups')->resetCache()
 php artisan es:index-documents --types=beatmapsets --inplace
 ```
 
-### Reindex all artist tracks/beatmapsets/posts/users (the one in main es) for search
+### Reindex all artist tracks/beatmapsets/posts/users (the ones in main es instance) for search
 
 ```shell
 php artisan es:index-documents --inplace
